@@ -1,0 +1,10 @@
+{
+  "name": "Vizer Agente Zero",
+  "baseUrl": "https://vizer.bond",
+  "lang": "pt-br",
+  "description": "Plugin do Agente Zero para CloudStream",
+  "version": 1,
+  "type": "TvSeries"
+}
+}
+
